@@ -3,7 +3,7 @@
 ## How to get/set configuiration - status info
 
 ### Configuration
-
+(ack to [Mark Tees](https://github.com/mkbt) for providing the list)
 * Check out the examples in the 'juniper' directory if you haven't already. Outside of using a context manager there are helpers for building the xml snippets to send.
 https://github.com/leopoul/ncclient/blob/master/examples/juniper/edit-config-std.py
 
