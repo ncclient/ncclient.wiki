@@ -1,3 +1,5 @@
 Welcome to the ncclient wiki!
 
-Check "here":https://github.com/leopoul/ncclient/wiki/Tips for tips on interoperating with network devices
+Check "here":https://github.com/ncclient/ncclient/wiki/Tips for tips on interoperating with network devices
+
+To debug NETCONF subsystem connectivity issues, check the "Debug":https://github.com/ncclient/ncclient/wiki/Debug page.
