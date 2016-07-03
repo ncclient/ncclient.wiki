@@ -2,13 +2,13 @@
 
 ### Test netconf subsystem response
 
-This is usually done via cli. To connect to the netconf subsystem of a device:
+This is usually done via cli. To connect to the NETCONF subsystem of a device:
 
 ```
 ssh (<user>@)<device_ip_or_hostname> -s netconf
 ```
-This assumes that the device netconf configuration guidelines have been followed and netconf is enabled.
-If that fails, it's possible that you need to define the port at which netconf is listening for connections. This is done by adding "-p <port>" on the above command.
+This assumes that the device NETCONF configuration guidelines have been followed and NETCONF is enabled.
+If that fails, it's possible that you need to define the port at which NETCONF is listening for connections. This is done by adding "-p <port>" on the above command.
 
 Depending on whether password or ssh key access is configured you may get a password prompt. The successful completion of the process will return a hello message from the device along with its capabilities:
 ```
