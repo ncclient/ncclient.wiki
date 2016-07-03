@@ -1,6 +1,6 @@
 ## Debug
 
-### Test netconf subsystem response
+### Test NETCONF subsystem response
 
 This is usually done via cli. To connect to the NETCONF subsystem of a device:
 
