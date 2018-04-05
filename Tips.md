@@ -1,6 +1,6 @@
 # Juniper
 
-## How to get/set configuiration - status info
+## How to get/set configuration - status info
 
 ### Configuration
 (ack to [Mark Tees](https://github.com/mkbt) for providing the list)
